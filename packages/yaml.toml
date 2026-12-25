@@ -25,3 +25,8 @@ tag = "v0.2.0"
 version = "0.2.1"
 git = "https://github.com/jamesc/beamtalk-yaml"
 tag = "v0.2.1"
+
+[[versions]]
+version = "0.3.0"
+git = "https://github.com/jamesc/beamtalk-yaml.git"
+tag = "v0.3.0"
