@@ -120,3 +120,9 @@ tag = "v0.3.10"
 version = "0.3.11"
 git = "https://github.com/jamesc/beamtalk-http.git"
 tag = "v0.3.11"
+
+[[versions]]
+version = "0.4.0"
+git = "https://github.com/jamesc/beamtalk-http.git"
+tag = "v0.4.0"
+min-beamtalk = "0.10.0"
