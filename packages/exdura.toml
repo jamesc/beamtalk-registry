@@ -1,0 +1,9 @@
+name = "exdura"
+description = "Durable workflows for Beamtalk that survive crashes and restarts"
+licenses = ["Apache-2.0"]
+
+[[versions]]
+version = "0.3.0"
+git = "https://github.com/jamesc/beamtalk-exdura.git"
+tag = "v0.3.0"
+min-beamtalk = "0.10.0"
