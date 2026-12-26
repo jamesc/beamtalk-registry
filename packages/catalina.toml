@@ -66,3 +66,9 @@ version = "0.2.11"
 git = "https://github.com/jamesc/beamtalk-catalina.git"
 tag = "v0.2.11"
 min-beamtalk = "0.10.0"
+
+[[versions]]
+version = "0.2.12"
+git = "https://github.com/jamesc/beamtalk-catalina.git"
+tag = "v0.2.12"
+min-beamtalk = "0.10.0"
