@@ -1,0 +1,7 @@
+name = "liquid"
+description = "Liquid-subset template engine (lexer, parser, AST, renderer) for Beamtalk"
+
+[[versions]]
+version = "0.1.0"
+git = "https://github.com/jamesc/beamtalk-liquid.git"
+tag = "v0.1.0"
